@@ -8,23 +8,29 @@
 </head>
 <body>
     <h1>My Image Gallery</h1>
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="animals">Animals</button>
+        <button class="filter-btn" data-filter="designs">Designs</button>
+</div>
     <div class="gallery">
-        <div class="image">
+        <div class="image" data-category="animals">
             <img src="images/image-1.jpg" alt="image-1">
         </div>
-        <div class="image">
+        <div class="image" data-category="animals">
             <img src="images/image-2.jpg" alt="image-2">
         </div>
-        <div class="image">
+        <div class="image" data-category="nature">
             <img src="images/image-3.jpg" alt="image-3">
         </div>
-        <div class="image">
+        <div class="image" data-category="nature">
             <img src="images/image-4.jpg" alt="image-4">
         </div>
-        <div class="image">
+        <div class="image" data-category="nature">
             <img src="images/image-5.jpg" alt="image-5">
         </div>
-        <div class="image">
+        <div class="image" data-category="designs">
             <img src="images/image-6.jpg" alt="image-6">
         </div>
     </div>
